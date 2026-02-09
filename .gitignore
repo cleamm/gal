@@ -1,0 +1,24 @@
+# build result
+**/build/
+/captures/
+platforms/
+gradle-dist/
+build-tools/
+platform-tools/
+
+# settings
+.idea/
+.gradle/
+local.properties
+*.iml
+
+# temp
+.temp/
+*.log
+
+# os files
+.DS_Store
+Thumbs.db
+
+# etc
+*.zip
